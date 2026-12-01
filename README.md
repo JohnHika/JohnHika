@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="John Hika, software engineer and data scientist" />
+  <img src="./assets/profile-header.svg" alt="John Hika, software engineer" />
 </div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&lines=Designing+systems+that+solve+real+problems;Writing+clean+code+that+teams+can+trust;Learning+in+public%2C+shipping+with+purpose" alt="Animated developer introduction" />
 </div>
 
-<p align="center"><a href="https://john-hika-portfolio.vercel.app">Portfolio</a> &nbsp; | &nbsp; Software Engineering &amp; Data Science &nbsp; | &nbsp; Building in public</p>
+<p align="center"><a href="https://john-hika-portfolio.vercel.app">Portfolio</a> &nbsp; | &nbsp; Software Engineering &nbsp; | &nbsp; Building in public</p>
 
 ```ts
 const johnHika = {
-  role: ["Software Engineer", "Certified Data Scientist"],
+  role: "Software Engineer",
   location: "Nairobi, working worldwide",
   focus: ["Full-stack development", "System design", "Applied AI"],
   currentlyLearning: ["MSc Artificial Intelligence", "Cloud-native patterns"],
@@ -21,11 +21,11 @@ const johnHika = {
 
 ## About Me
 
-I am a software engineer, certified data scientist and hands-on programmer. What I love is the craft: turning an idea into something reliable and useful, and staying with it until it works properly.
+I am a software engineer and hands-on programmer. What I love is the craft: turning an idea into something reliable and useful, and staying with it until it works properly.
 
 I enjoy the full development loop: understanding a problem, designing a solution, building the interface, connecting the services, and refining the details until the result feels solid.
 
-Learning is part of the work. I finished my BSc in Computer Science at St. Paul’s University in November 2026, I am studying for an MSc in Artificial Intelligence at Jomo Kenyatta University of Agriculture and Technology, and I hold a data science certificate from the GOMYCODE Data Scientist Bootcamp (November 2025).
+Learning is part of the work. I finished my BSc in Computer Science at St. Paul’s University in November 2026, I am studying for an MSc in Artificial Intelligence at Jomo Kenyatta University of Agriculture and Technology, and I completed the GOMYCODE Data Scientist Bootcamp (certificate of completion, November 2025).
 
 ## What I Bring
 
@@ -57,14 +57,6 @@ Learning is part of the work. I finished my BSc in Computer Science at St. Paul�
   <tr><td><b>Tooling</b></td><td>Git, GitHub Actions, Docker, OpenAI tooling</td></tr>
   <tr><td><b>Practices</b></td><td>API design, component architecture, documentation, delivery</td></tr>
 </table>
-
-## GitHub Dashboard
-
-<div align="center"><img src="./assets/engineering-dashboard.svg" alt="John Hika engineering dashboard" /></div>
-
-## Achievements
-
-<div align="center"><img src="./assets/trophies.svg" alt="John Hika achievement shelf" /></div>
 
 ## Beyond the Terminal
 
