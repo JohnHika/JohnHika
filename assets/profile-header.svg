@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
-  <title id="title">John Hika, software engineer, data scientist and founder of Arche Axon</title>
+  <title id="title">John Hika, software engineer and data scientist</title>
   <desc id="desc">An animated cyan terminal-inspired profile header.</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2="1">
@@ -15,7 +15,7 @@
   <g font-family="monospace" fill="#a5f3fc">
     <text x="72" y="56" font-size="16" opacity=".8">~/john-hika/profile</text>
     <text x="72" y="126" font-size="58" font-weight="700" filter="url(#glow)">JOHN HIKA</text>
-    <text x="76" y="164" font-size="19" fill="#e0f2fe">SOFTWARE ENGINEER  |  DATA SCIENTIST  |  FOUNDER, ARCHE AXON</text>
+    <text x="76" y="164" font-size="19" fill="#e0f2fe">SOFTWARE ENGINEER  |  CERTIFIED DATA SCIENTIST</text>
     <text x="76" y="205" font-size="14" fill="#67e8f9">&gt; build with intent. learn continuously. ship meaningful software.</text>
   </g>
 </svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="John Hika, software engineer, data scientist and founder of Arche Axon" />
+  <img src="./assets/profile-header.svg" alt="John Hika, software engineer and data scientist" />
 </div>
 
 <div align="center">
@@ -10,20 +10,22 @@
 
 ```ts
 const johnHika = {
-  role: "Software Engineer",
-  alsoA: ["Certified Data Scientist", "Founder of Arche Axon"],
+  role: ["Software Engineer", "Certified Data Scientist"],
   location: "Nairobi, working worldwide",
   focus: ["Full-stack development", "System design", "Applied AI"],
   currentlyLearning: ["MSc Artificial Intelligence", "Cloud-native patterns"],
+  loves: ["Hard problems", "Clean code", "Learning how things work"],
   principle: "Make it work. Make it clear. Make it last.",
 };
 ```
 
 ## About Me
 
-I am a software engineer, certified data scientist and founder of [Arche Axon](https://archeaxon.com), focused on turning ideas into reliable, useful products. I enjoy the full development loop: understanding a problem, designing a solution, building the interface, connecting the services, and refining the details until the result feels solid.
+I am a software engineer, certified data scientist and hands-on programmer. What I love is the craft: turning an idea into something reliable and useful, and staying with it until it works properly.
 
-I finished my BSc in Computer Science at St. Paul’s University in November 2026, and I am studying for an MSc in Artificial Intelligence at Jomo Kenyatta University of Agriculture and Technology. My data science certificate is from the GOMYCODE Data Scientist Bootcamp (November 2025).
+I enjoy the full development loop: understanding a problem, designing a solution, building the interface, connecting the services, and refining the details until the result feels solid.
+
+Learning is part of the work. I finished my BSc in Computer Science at St. Paul’s University in November 2026, I am studying for an MSc in Artificial Intelligence at Jomo Kenyatta University of Agriculture and Technology, and I hold a data science certificate from the GOMYCODE Data Scientist Bootcamp (November 2025).
 
 ## What I Bring
 
